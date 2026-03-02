@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <RootNamespace>Cmp.Presentation.Http</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Application\Application.Contracts\Application.Contracts.csproj" />
+      <ProjectReference Include="..\Application\Cmp.Application.Contracts\Cmp.Application.Contracts.csproj" />
+    </ItemGroup>
+
+</Project>
